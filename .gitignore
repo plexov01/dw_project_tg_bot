@@ -2,7 +2,7 @@
 .idea/
 data_raw/
 documents/
-data/
+temp_data/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
